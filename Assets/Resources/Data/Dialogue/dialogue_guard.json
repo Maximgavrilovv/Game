@@ -1,0 +1,29 @@
+{
+  "id": "dialogue_guard",
+  "startNodeId": "node_greet",
+  "nodes": [
+    {
+      "id": "node_greet",
+      "speaker": "Guard",
+      "text": "Halt! State your business.",
+      "events": ["npcTalked:npc_guard"],
+      "choices": [
+        { "text": "Just passing through.", "nextNodeId": "node_dismiss" },
+        { "text": "I need information.", "nextNodeId": "node_info" }
+      ]
+    },
+    {
+      "id": "node_dismiss",
+      "speaker": "Guard",
+      "text": "Move along then.",
+      "next": ""
+    },
+    {
+      "id": "node_info",
+      "speaker": "Guard",
+      "text": "The elder was last seen heading north.",
+      "events": ["startQuest:quest_tutorial"],
+      "next": ""
+    }
+  ]
+}

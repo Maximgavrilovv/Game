@@ -1,0 +1,17 @@
+{
+  "id": "quest_tutorial",
+  "title": "First Steps",
+  "description": "Get familiar with the world.",
+  "objectives": [
+    {
+      "id": "obj_talk_guard",
+      "type": "TalkTo",
+      "target": "npc_guard",
+      "description": "Talk to the guard",
+      "count": 1
+    }
+  ],
+  "rewards": { "experience": 50, "gold": 10, "items": [] },
+  "prerequisiteFlags": [],
+  "completionFlag": "tutorial_done"
+}
